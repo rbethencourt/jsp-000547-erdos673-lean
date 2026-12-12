@@ -1,0 +1,16 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Erdos673.erdos_673",
+    "Erdos673.erdos_673.parts.i",
+    "Erdos673.erdos_673.parts.ii",
+    "Erdos673.erdos_673.variants.average",
+    "Erdos673.erdos_673.variants.tao"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
